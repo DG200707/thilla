@@ -1,121 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Next Level Loading Animation</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <title> business Web site  </title>
+  <link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Bungee&family=Caprasimo&family=Chango&family=Domine:wght@400..700&family=Electrolize&family=Honk:SHLN@97.9&family=Michroma&family=Orbitron&family=Rubik+Mono+One&family=Russo+One&family=Smooch+Sans:wght@100..900&family=Unbounded:wght@200..900&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+
 </head>
 <body>
-    <!-- Particle Background -->
-    <div class="particles-container">
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
-        <div class="particle"></div>
+       <div class="divfuck">
+         <P class="mainfont"> <span id="fub"> Admim </span> Thilla Story.</P>
+       </div>
+          <br>
+          <br>
+          <br>
+          <br>
+        <div class="profile-picture">
+    <img class="img1" src="https://files.catbox.moe/k22n1i.jpg" width="190px">
+       </div>
+       
+          <h1> Thilla Online Store </h1>
+            
+          <div class="dassa1">
+                 <br>
+          	<p class="dassap1"> My Description </p>
+          	<p class="dassap2"> Hii... users
+          	       <br><br>
+                I am Admin Thilla
+                    <br><br>
+       i'm from sri lanaka and online bissnesmen 
+                    <br><br>
+      you can check my services list and choice the what you want. after contact us me and get your service 100% trustedly.</p>
+             
+          </div>
+          
+  <button class="backv1" onclick="document.body.classList.toggle('dark')">
+               🌞
+          </button>
+           
+            <br>
+            <br>
+            <br>
+            <br>
+            
+    <div>
+        <audio id="audio">
+       <source src="https://files.catbox.moe/w065i7.mp3" type="audio/mp3">
+        </audio>
+<button id="playpuseBtn" onclick="playPause()"> &#9658;</button>
+        &nbsp;
+        &nbsp;
     </div>
-
-    <!-- Theme Selector -->
-    <div class="theme-selector">
-        <button class="theme-btn active" data-theme="neon">Neon</button>
-        <button class="theme-btn" data-theme="cyber">Cyber</button>
-        <button class="theme-btn" data-theme="cosmic">Cosmic</button>
-        <button class="theme-btn" data-theme="minimal">Minimal</button>
-    </div>
-
-    <div class="container">
-        <div class="loading-container">
-            <!-- Advanced Morphing Spinner -->
-            <div class="morphing-spinner">
-                <div class="spinner-core"></div>
-                <div class="spinner-ring ring-1"></div>
-                <div class="spinner-ring ring-2"></div>
-                <div class="spinner-ring ring-3"></div>
-                <div class="spinner-ring ring-4"></div>
-            </div>
-            
-            <!-- Floating Elements -->
-            <div class="floating-elements">
-                <div class="float-element element-1"></div>
-                <div class="float-element element-2"></div>
-                <div class="float-element element-3"></div>
-                <div class="float-element element-4"></div>
-            </div>
-            
-            <!-- Advanced Dots with Trail Effect -->
-            <div class="dots-container">
-                <div class="dot-trail">
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                    <div class="dot"></div>
-                    <div class="dot"></div>
+           
+           
+      <div class="popup" id="popup">
+         <h3> Thilla Online Store </h3>
+     <img class="img1" src="https://files.catbox.moe/5gzptr.jpg" width="100%"> <br> <br>
+    <button class="button1" onclick="closePopup()">Close</button> <br>
+         </div>   
+           <br><br>
+               
+          <div class="dassav1">
+   <img class="img2" src="https://files.catbox.moe/5x0rwb.jpg" width="70%"> 
+              <br>
+            <p id="emp2"></p>
+   <button id="button11"> More Details </button>
+   <button id="button110"> Close Details </button>
                 </div>
-            </div>
-            
-            <!-- Animated Loading Text -->
-            <div class="loading-text">
-                <span class="loading-word">Loading</span>
-                <span class="loading-dots">...</span>
-            </div>
-            
-            <!-- Advanced Progress Bar -->
-            <div class="progress-container">
-                <div class="progress-track">
-                    <div class="progress-bar">
-                        <div class="progress-glow"></div>
-                    </div>
-                    <div class="progress-percentage">0%</div>
-                </div>
-            </div>
-
-            <!-- Loading Stats -->
-            <div class="loading-stats">
-                <div class="stat">
-                    <span class="stat-label">Memory</span>
-                    <div class="stat-bar">
-                        <div class="stat-fill" data-stat="memory"></div>
-                    </div>
-                </div>
-                <div class="stat">
-                    <span class="stat-label">CPU</span>
-                    <div class="stat-bar">
-                        <div class="stat-fill" data-stat="cpu"></div>
-                    </div>
-                </div>
-                <div class="stat">
-                    <span class="stat-label">Network</span>
-                    <div class="stat-bar">
-                        <div class="stat-fill" data-stat="network"></div>
-                    </div>
-                </div>
-            </div>
+          
+              <br><br>
+              
+          <div class="dassav1">
+    <img class="img2" src="https://files.catbox.moe/4yvawn.jpg" width="70%">
+                  <br>
+            <p id="emp3"> </p>
+   <button id="button22"> More Details </button>
+   <button id="button220"> Close Details </button>
+          </div>
+              <br><br>
+              
+          <div class="dassav1">
+   <img class="img2" src="https://files.catbox.moe/3186z1.jpg" width="70%">
+                <br>
+            <p id="emp4"> </p>
+   <button id="button33"> More Details </button>
+   <button id="button330"> Close Details </button>
         </div>
-        
-        <!-- Content that appears after loading -->
-        <div class="content hidden">
-            <div class="success-animation">
-                <div class="checkmark">
-                    <div class="checkmark-circle"></div>
-                    <div class="checkmark-stem"></div>
-                    <div class="checkmark-kick"></div>
-                </div>
-            </div>
-            <h1>Welcome to the Future!</h1>
-            <p>Your advanced loading experience is complete.</p>
-            <div class="action-buttons">
-                <button onclick="showLoading()" class="btn btn-primary">Reload Animation</button>
-                <button onclick="toggleSound()" class="btn btn-secondary">Toggle Sound</button>
-                <button onclick="changeSpeed()" class="btn btn-tertiary">Change Speed</button>
-            </div>
+              <br><br>
+              
+          <div class="dassav1">
+   <img class="img2" src="https://files.catbox.moe/c26pcg.jpg" width="70%">
+              <br>
+            <p id="emp5"> </p>
+   <button id="button44"> More Details </button>
+   <button id="button440"> Close Details </button>
         </div>
+               <br><br>
+               
+          <div class="dassav1">
+    <img class="img2" src="https://files.catbox.moe/9rssx5.jpg" width="70%"
+              <br>
+            <p id="emp6"> </p>
+   <button id="button55"> More Details </button>
+   <button id="button550"> Close Details </button>
+          </div>
+            <br><br>
+               
+          <div class="dassav3">
+          	<h3> Payment Method </h3>
+      <img class="img2" src="https://files.catbox.moe/18fbmk.jpg" width="70%"
+               <br>
+            <p class="id7"> </p>
+   <button id="button66"> More Details </button>
+   <button id="button660"> Close Details </button>
+          </div>
+              <br><br>
+             <br>
+             
+          <div class="dassav2">
+      <h2> Admin Thilla Contact Details </h2>
+              <br>
+   <a  href="https://wa.me/+94767208992?text=_𝙷𝙴𝚈_📍" class="dassa-a1" target="_blank">
+     <i class="fab fa-whatsapp" aria-hidden="true"></i>
+      Whtsapp Contact </a> <br> <br> 
+           <br>
+            <br>
+              
+   <a href="t.me/realkenzo_01" class="dassa-a2" target="_blank">
+     <i class="fab fa-telegram" aria-hidden="true"></i>
+      Contact telegram
+   </a> <br> <br>
+          <br>
+              <br>
+              
+  <a class="dassa-a3" href="https://www.facebook.com/share/1A15yPjNkn/"> 
+  <i class="fab fa-facebook" aria-hidden="true"></i>
+  Contact Facebook </a> <br>
+             <br>
+             <br>
+          </div>
+             <br>
+             <br>
+           <!-- From Uiverse.io by Ratinax --> 
+
+<div class="loader">
+      <div class="intern">
+      </div>
+  <div class="external-shadow">
+    <div class="central">
     </div>
-    
-    <script src="script.js"></script>
+  </div>
+</div>
+        <script src="script.js"></script>
 </body>
+
 </html>
